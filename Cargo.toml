@@ -1,0 +1,18 @@
+[package]
+name = "swimpack"
+version = "1.0.0"
+edition = "2021"
+description = "Lossless schema-aware compressor for archived FAA SWIM (TFMS) messages"
+license = "MIT"
+repository = "https://github.com/kylemcdonald/swimpack"
+
+[dependencies]
+memchr = "2"
+rustc-hash = "2"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+debug = false
+strip = true
